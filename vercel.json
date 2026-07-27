@@ -1,4 +1,5 @@
 {
+  "name": "riskguard-dosen",
   "buildCommand": "cd frontend && npm run build",
   "outputDirectory": "frontend/dist",
   "devCommand": "cd frontend && npm run dev",
