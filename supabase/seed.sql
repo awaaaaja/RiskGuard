@@ -1,0 +1,2 @@
+-- seed.sql — Data sintetis-bootstrap untuk fase awal
+-- Akan diisi saat implementasi modul dataset sintetis
