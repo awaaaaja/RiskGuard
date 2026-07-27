@@ -30,6 +30,11 @@ router.beforeEach(async (to, _from, next) => {
 
   const store = useAuthStore()
 
+  if (store.isLoggedIn && to.name === 'home') {
+    next({ name: store.isPeneliti ? 'dashboard' : 'survey' })
+    return
+  }
+
   if (to.meta.requiresAuth && !store.isLoggedIn) {
     next({ name: 'home' })
     return

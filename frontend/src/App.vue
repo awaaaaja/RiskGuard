@@ -1,17 +1,12 @@
 <script setup lang="ts">
 import { onMounted } from 'vue'
-import { useRouter } from 'vue-router'
 import { useAuthStore } from '@/stores/auth'
 import { initAuth } from '@/composables/useAuth'
 
 const store = useAuthStore()
-const router = useRouter()
 
 onMounted(async () => {
   await initAuth()
-  if (!store.isLoggedIn && router.currentRoute.value.name !== 'home') {
-    router.replace({ name: 'home' })
-  }
 })
 </script>
 
